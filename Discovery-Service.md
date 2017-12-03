@@ -55,3 +55,4 @@ The pyFF discovery service is a moving target. Here are some of the issues that 
 
 * refactor lowlevel ds-client from storage-oriented API to cross-domain API using krakenjs
 * use websockets as fallback
+* extend jquery widget to support more list mechanisms
