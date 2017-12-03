@@ -9,7 +9,7 @@ There are 3 ways to integrate with the discovery service in pyFF:
 
 Sample HTML:
 
-`
+```
 <div id="ds"
      data-href="{{ entity['entity_id'] }}"
      data-mdq="https://some.mdq.server/"
@@ -25,12 +25,12 @@ Sample HTML:
         </div>
      </div>
 </div>
-`
+```
 
 and then use this javascript
 
-`
+```
 $(document).ready(function() {
    $("#ds").discovery_client();
 });
-`
+```
