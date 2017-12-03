@@ -20,7 +20,6 @@ Sample HTML:
      data-inputfieldselector="#searchinput">
      <div class="form-group">
         <div class="input-group">
-           <div class="input-group-addon"><i id="searchindicator" class="fa fa-search"></i></div>
            <input id="searchinput" class="form-control" type="search"/>
         </div>
      </div>
