@@ -33,3 +33,4 @@ $(document).ready(function() {
    $("#ds").discovery_client();
 });
 ```
+It is in fact trivial to implement your own SAML discovery service based on this HTML+js template. 
