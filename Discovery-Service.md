@@ -33,4 +33,25 @@ $(document).ready(function() {
    $("#ds").discovery_client();
 });
 ```
-It is in fact trivial to implement your own SAML discovery service based on this HTML+js template. 
+It is in fact trivial to implement your own SAML discovery service based on this HTML+js template. In order to use this on your own SP using the nightly.pyff.io instance you might include something like this:
+
+```
+<div id="ds"
+     data-href="sp entity id"
+     data-mdq="https://nightly.pyff.io"
+     data-store="https://nightly.pyff.io/storage/"
+     data-inputfieldselector="#searchinput">
+     <div class="form-group">
+        <div class="input-group">
+           <input id="searchinput" class="form-control" type="search"/>
+        </div>
+     </div>
+</div>
+```
+
+## Future development
+
+The pyFF discovery service is a moving target. Here are some of the issues that will (have to be) addressed in the near future:
+
+* refactor lowlevel ds-client from storage-oriented API to cross-domain API using krakenjs
+* use websockets as fallback
