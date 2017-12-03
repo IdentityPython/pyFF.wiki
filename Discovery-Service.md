@@ -11,10 +11,10 @@ Sample HTML:
 
 ```
 <div id="ds"
-     data-href="{{ entity['entity_id'] }}"
-     data-mdq="https://some.mdq.server/"
-     data-store="https://some.pyff.server/"
-     data-search="https://some.mdq.server/"
+     data-href="sp entity id"
+     data-mdq="mdq server base URL"
+     data-store="pyff instance /storage URL"
+     data-search="pyff instance search URL"
      data-list="an optional URL returning a list"
      data-related="a hint domain"
      data-inputfieldselector="#searchinput">
