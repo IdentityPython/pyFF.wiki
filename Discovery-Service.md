@@ -41,7 +41,11 @@ $(document).ready(function() {
    $("#ds").discovery_client();
 });
 ```
-It is in fact trivial to implement your own SAML discovery service based on this HTML+js template. In order to use this on your own SP using the nightly.pyff.io instance you might include something like this:
+It is in fact trivial to implement your own SAML discovery service based on this HTML+js template. 
+
+## Example using nightly.pyff.io
+
+In order to use this on your own SP using the nightly.pyff.io instance you might include something like this:
 
 ```
 <html>
