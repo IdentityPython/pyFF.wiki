@@ -26,7 +26,15 @@ Sample HTML:
 </div>
 ```
 
-and then use this javascript
+Next include the following dependencies:
+
+```
+<script type="text/javascript" src="<base URL>/static/js/client.min.js"></script>
+<script type="text/javascript" src="<base URL>/static/js/ds-client.js"></script>
+<script type="text/javascript" src="<base URL>/static/js/jquery-ds-widget.js"></script>
+```
+
+and then use this javascript to activate the discovery client
 
 ```
 $(document).ready(function() {
@@ -36,6 +44,16 @@ $(document).ready(function() {
 It is in fact trivial to implement your own SAML discovery service based on this HTML+js template. In order to use this on your own SP using the nightly.pyff.io instance you might include something like this:
 
 ```
+<html>
+<head>
+...
+<script type="text/javascript" src="https://nightly.pyff.io/static/js/client.min.js"></script>
+<script type="text/javascript" src="https://nightly.pyff.io/static/js/ds-client.js"></script>
+<script type="text/javascript" src="https://nightly.pyff.io/static/js/jquery-ds-widget.js"></script>
+</head>
+
+<body>
+...
 <div id="ds"
      data-href="sp entity id"
      data-mdq="https://nightly.pyff.io"
@@ -47,6 +65,8 @@ It is in fact trivial to implement your own SAML discovery service based on this
         </div>
      </div>
 </div>
+</body>
+</html>
 ```
 
 ## Future development
