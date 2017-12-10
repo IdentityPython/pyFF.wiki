@@ -38,9 +38,15 @@ and then use this javascript to activate the discovery client
 
 ```
 $(document).ready(function() {
-   $("#ds").discovery_client();
+   $("#ds").discovery_client(options);
 });
 ```
+There are a few options that you can set:
+
+* **before**: function(entities) - a function called with the list of entities before it is rendered. If you modify the list of entities you must return the list.
+* **after**: function(count) - a function called with the number of entities rendered. This can be used to optionally render a search-box if the count == 0
+* **render**: function(entity) - return html to be rendered for the entity.
+
 It is in fact trivial to implement your own SAML discovery service based on this HTML+js template. 
 
 ## Example using nightly.pyff.io
