@@ -1,8 +1,10 @@
 # Key Concepts
 
 * pyFF is a SAML metadata processor.
-* pyFF can be used to fetch, validate, transform, store, index and search SAML metadata.
+* pyFF can be used to fetch, validate, verify, sign, transform, store, index and search SAML metadata.
 * pyFF does its work by following small programs called _pipelines_ written in yaml syntax consisting of steps/primitives called _pipes_
+
+Deploying pyFF typically means figuring out what SAML metadata to fetch and from where, how to transform it to suit your metadata consumers expectations and needs and finally publish the metadata. All these steps are encoded in a yaml-file called a pipeline which pyFF executes like a program.
 
 # The pyFF execution model
 
