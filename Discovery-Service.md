@@ -1,7 +1,7 @@
 
 **This page describes the current discovery service in pyFF which is being deprecated as of version 1.0.0**
 
-For information/preview about the recommended replacement cf [TheIdentitySelector](github.com/TheIdentitySelector) project.
+For information/preview about the recommended replacement cf [TheIdentitySelector](https://github.com/TheIdentitySelector) project.
 
 There are 3 ways to integrate with the discovery service in pyFF: 
 
