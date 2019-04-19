@@ -3,6 +3,8 @@
 
 For information/preview about the recommended replacement cf [TheIdentitySelector](https://github.com/TheIdentitySelector) project.
 
+***
+
 There are 3 ways to integrate with the discovery service in pyFF: 
 
 1. Use the SAML identity provider discovery protocol.
