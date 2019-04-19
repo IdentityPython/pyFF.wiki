@@ -57,4 +57,4 @@ Create the file $HOME/pyff/mdx.fd with the following contents:
 # docker run -ti -v $HOME/pyff:/tmp/pyff -p 127.0.0.1:8080:8080
 ```
 
-Point your browser to 127.0.0.1:8080 and enjoy!
+Point your browser to 127.0.0.1:8080 and enjoy! The pipeline you created creates a mirror copy of all of edugain for you to play around with.
