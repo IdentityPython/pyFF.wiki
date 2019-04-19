@@ -8,7 +8,7 @@ Deploying pyFF typically means figuring out what SAML metadata to fetch and from
 
 # The pyFF execution model
 
-The following diagram illustrates the relationships between the core concepts of pyFF:
+The following diagram illustrates the relationships between the elements that make up the pyFF execution model.
 
 [[images/architecture1.svg]]
 
