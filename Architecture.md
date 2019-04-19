@@ -12,9 +12,8 @@ The following diagram illustrates the relationships between the elements that ma
 
 [[images/architecture1.svg]]
 
-* a pipeline (consisting of pipes) transforms an initial state to an object - typically a piece of SAML metadata
-* there are no loops in the pyFF pipeline programming language so all pipelines will probably terminate
+* a pipeline transforms an initial state to an object 
 * the pyFF metadata store is updated using the *load* pipe and queried using the *select* step.
 
-Most pyFF pipelines will contain at least one *select* statement and one *load* statement. The latter is used to fetch metadata (either local or remote) and the former is used to populate the *active tree* which subsequent pipes modify to form the resulting object.
+Most pyFF pipelines will contain at least one *select* statement and one *load* statement. The latter is used to fetch metadata (either local or remote) and the former is used to populate the *active tree* which subsequent pipes modify to form the resulting object. The object resulting from a pipeline execution (and indeed from each step in the pipeline) is often called *the active tree* because it is usually a SAML metadata DOM tree. However since some pipes transform the DOM to another type of object (eg to a JSON representation) the term active tree is discouraged.
 
