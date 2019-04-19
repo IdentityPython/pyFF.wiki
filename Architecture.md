@@ -17,3 +17,10 @@ The following diagram illustrates the relationships between the elements that ma
 * the pyFF metadata store is updated using the *load* pipe and queried using the *select* step.
 
 Most pyFF pipelines will contain at least one *select* statement and one *load* statement. The latter is used to fetch metadata (either local or remote) and the former is used to populate the *active tree* which subsequent pipes modify to form the resulting object.
+
+# Running pyFF
+
+There are two ways to deploy pyFF:
+
+1. Use the pyff command to execute a pipeline. This is sometimes called batch or one-shot mode. In this case pyFF runs through the steps of the pipeline and terminates when done.
+2. Use the pyff server (either via pyffd or via the pyff api wsgi application). In this mode pyFF starts a service which can be access either as a web application or a REST api or both. The API is based on the Metadata Query Protocol (draft-young-md-query) along with a small set of [extensions](MDQ Extensions).
