@@ -14,7 +14,7 @@ Starting with 0.11 pyFF is embarking on a process to transform from a monolithic
 ## What will pyFF 1.0.0 look like?
 
 * The 1.0.0 release of pyFF will most likely not be shipped with any HTML frontend. Instead pyFF will come with a sample docker compose file that will launch the pyFF core along with a frontend management and discovery service application.
-* pyFF 1.0.0 will not include an update thread as does the current version of pyffd. Instead the caller will control how and when metadata is updated. By exposing the pipeline to a POST-based API the caller can decide how often the metadata should be updated. This change simplifies pyFF core quite a bit and enables future features like differential updates.
+* pyFF 1.0.0 will probably use apscheduler to provide a more consistent way to handle background tasks.
 
 ## What does the path to 1.0.0 look like?
 
