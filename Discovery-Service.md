@@ -1,7 +1,7 @@
 
 **This page describes the OLD discovery service in pyFF which has been removed as of version 2.0.0**
 
-For information/preview about the recommended replacement cf [TheIdentitySelector](https://github.com/TheIdentitySelector) project.
+The recommended replacement is the [TheIdentitySelector/thiss-js](https://github.com/TheIdentitySelector/thiss-js) project
 
 ***
 
