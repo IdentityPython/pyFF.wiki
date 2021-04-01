@@ -33,3 +33,4 @@ The latter type are akin to language primitives in the pyFF programming language
 * **break** terminates execution of a pipeline
 * **end** terminates pyFF
 * **fork** make a copy of the active object and execute a child pipeline
+* **map** loop over all entities in the current select set
