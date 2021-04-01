@@ -1,5 +1,5 @@
 
-**This page describes the current discovery service in pyFF which is being deprecated as of version 1.0.0**
+**This page describes the OLD discovery service in pyFF which has been removed as of version 2.0.0**
 
 For information/preview about the recommended replacement cf [TheIdentitySelector](https://github.com/TheIdentitySelector) project.
 
