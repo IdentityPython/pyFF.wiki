@@ -84,11 +84,3 @@ In order to use this on your own SP using the nightly.pyff.io instance you might
 </body>
 </html>
 ```
-
-## Future development
-
-The pyFF discovery service is a moving target. Here are some of the issues that will (have to be) addressed in the near future:
-
-* refactor lowlevel ds-client from storage-oriented API to cross-domain API using krakenjs
-* use websockets as fallback
-* extend jquery widget to support more list mechanisms
